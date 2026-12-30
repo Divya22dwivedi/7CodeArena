@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Production Build Outputs
+dist/
+dist-ssr/
+build/
+
+# Environment Variables & Secrets
+.env
+.env.*
+*.env
+
+# Logs & Cache
+logs/
+*.log
+*.eslintcache
+.vitest/
+coverage/
+
+# Local Uploads & OS Artifacts
+uploads/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
