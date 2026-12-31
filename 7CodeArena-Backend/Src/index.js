@@ -49,7 +49,7 @@ const jobEligibilityCodeRouter = require('./routes/jobEligibilityCodeRoute');
 const guildRouter = require('./routes/guildRoute');
  
 
-
+const certifyRouter = require("./routes/CertifyRoute");
 /*
 const redirectToHttps = (req,res,next)=> {
     if(req.headers['x-forwarded-proto'] !== 'https'){
@@ -137,15 +137,16 @@ app.use(cors({
 
 
 // Middleware Setup
- app.use(express.json({ limit: '50mb' }));
+app.use(express.json({ limit: '50mb' }));
 
 app.use(cookieParser());
 app.use(express.urlencoded({ limit: '50mb', extended: true, parameterLimit: 50000 }));
 
-app.use('/user',userRouter)
-app.use('/auth',authRouter)
+app.use('/user',userRouter);
+app.use('/auth',authRouter);
 
-app.use('/security',securityRouter)
+app.use("/certify", certifyRouter);
+app.use('/security',securityRouter);
 
 app.use('/problem', problemRouter);
 app.use('/bug', bugReportRouter);
